@@ -1,0 +1,395 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "swiftblock/testimonials-bento",
+  "version": "0.1.0",
+  "title": "Testimonials Bento",
+  "category": "widgets",
+  "icon": "grid-view",
+  "description": "Bento grid testimonials section with metrics, ratings, and customizable colors.",
+  "example": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": "Testimonials"
+    },
+    "heading": {
+      "type": "string",
+      "default": "Results that speaks volume"
+    },
+    "subHeading": {
+      "type": "string",
+      "default": "Read success stories"
+    },
+    "description": {
+      "type": "string",
+      "default": "Find out how our happy clients are raving about us."
+    },
+    "cards": {
+      "type": "array",
+      "default": [
+        {
+          "layout": "tall",
+          "style": "light",
+          "metric": "8X",
+          "metricLabel": "Increase in conversion rate",
+          "content": "The results we've seen after partnering with this company have exceeded our expectations. From the initial consultation to the ongoing support, their team has been professional, knowledgeable, and dedicated to our success.",
+          "authorName": "David Callahan",
+          "designation": "Marketing Director, Spotify",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": "",
+          "logoId": 0,
+          "logoUrl": "",
+          "logoAlt": ""
+        },
+        {
+          "layout": "wide",
+          "style": "light",
+          "metric": "2X",
+          "metricLabel": "Increase in lead generation",
+          "content": "We've seen a remarkable increase in our lead generation since we started using this service. The intuitive interface and powerful features have made it easy for our team to adapt and thrive.",
+          "authorName": "Sarah Mitchel",
+          "designation": "Marketing Director, Google",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": "",
+          "logoId": 0,
+          "logoUrl": "",
+          "logoAlt": ""
+        },
+        {
+          "layout": "small",
+          "style": "light",
+          "metric": "",
+          "metricLabel": "",
+          "content": "We've seen a remarkable increase in our lead generation since we started using this service. The intuitive interface and powerful features have made it easy for our team to adapt and thrive.",
+          "authorName": "Tom Becker",
+          "designation": "Founder, PulseCore",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": "",
+          "logoId": 0,
+          "logoUrl": "",
+          "logoAlt": ""
+        },
+        {
+          "layout": "small",
+          "style": "dark",
+          "metric": "",
+          "metricLabel": "",
+          "content": "We've seen a remarkable increase in our lead generation since we started using this service. The intuitive interface and powerful features have made it easy for our team to adapt and thrive.",
+          "authorName": "Sarah Mitchel",
+          "designation": "Marketing Director, Google",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": "",
+          "logoId": 0,
+          "logoUrl": "",
+          "logoAlt": ""
+        }
+      ]
+    },
+    "clientsText": {
+      "type": "string",
+      "default": "1500 satisfied clients love our services"
+    },
+    "rating": {
+      "type": "string",
+      "default": "4.9"
+    },
+    "reviewsText": {
+      "type": "string",
+      "default": "Based on 1.5k reviews"
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "View all reviews"
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": "#"
+    },
+    "sectionBgColor": {
+      "type": "string",
+      "default": "#f7f5f2"
+    },
+    "containerBgColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "cardBgColor": {
+      "type": "string",
+      "default": "#f3f4f6"
+    },
+    "cardDarkBgColor": {
+      "type": "string",
+      "default": "#1e1e1e"
+    },
+    "headingColor": {
+      "type": "string",
+      "default": "#111827"
+    },
+    "subHeadingColor": {
+      "type": "string",
+      "default": "#6b7280"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#374151"
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#2b7fff"
+    },
+    "buttonBgColor": {
+      "type": "string",
+      "default": "#f3f4f6"
+    },
+    "buttonTextColor": {
+      "type": "string",
+      "default": "#111827"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "system-ui, sans-serif"
+    },
+    "headingFontSize": {
+      "type": "number",
+      "default": 48
+    },
+    "headingFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "headingFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "subHeadingFontSize": {
+      "type": "number",
+      "default": 32
+    },
+    "subHeadingFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "subHeadingFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "descriptionFontSize": {
+      "type": "number",
+      "default": 15
+    },
+    "descriptionFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "descriptionFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "labelFontSize": {
+      "type": "number",
+      "default": 14
+    },
+    "labelFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "labelFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "metricFontSize": {
+      "type": "number",
+      "default": 48
+    },
+    "metricFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "metricFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "metricLabelFontSize": {
+      "type": "number",
+      "default": 18
+    },
+    "metricLabelFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "metricLabelFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "contentFontSize": {
+      "type": "number",
+      "default": 15
+    },
+    "contentFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "contentFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "nameFontSize": {
+      "type": "number",
+      "default": 15
+    },
+    "nameFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "nameFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "designationFontSize": {
+      "type": "number",
+      "default": 14
+    },
+    "designationFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "designationFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "smallCardFontSize": {
+      "type": "number",
+      "default": 13
+    },
+    "smallCardFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "smallCardFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "buttonFontSize": {
+      "type": "number",
+      "default": 14
+    },
+    "buttonFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "buttonFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingY": {
+      "type": "number",
+      "default": 48
+    },
+    "sectionPaddingYTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingYMobile": {
+      "type": "number",
+      "default": 32
+    },
+    "sectionPaddingX": {
+      "type": "number",
+      "default": 24
+    },
+    "sectionPaddingXTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingXMobile": {
+      "type": "number",
+      "default": 16
+    },
+    "containerPadding": {
+      "type": "number",
+      "default": 48
+    },
+    "containerPaddingTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "containerPaddingMobile": {
+      "type": "number",
+      "default": 32
+    },
+    "cardPadding": {
+      "type": "number",
+      "default": 24
+    },
+    "cardPaddingTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "cardPaddingMobile": {
+      "type": "number",
+      "default": 20
+    },
+    "gridGap": {
+      "type": "number",
+      "default": 20
+    },
+    "gridGapTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "gridGapMobile": {
+      "type": "number",
+      "default": 16
+    },
+    "headerMarginBottom": {
+      "type": "number",
+      "default": 40
+    },
+    "headerMarginBottomTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "headerMarginBottomMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionLayout": {
+      "type": "string",
+      "default": "contained"
+    },
+    "containerWidth": {
+      "type": "string",
+      "default": "1280"
+    },
+    "customContainerWidth": {
+      "type": "number",
+      "default": 1280
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ],
+      "padding": false,
+      "blockGap": false
+    }
+  },
+  "textdomain": "swiftblock-elements",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

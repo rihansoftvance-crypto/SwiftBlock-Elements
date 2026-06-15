@@ -1,0 +1,973 @@
+# Copyright (C) 2026 johirrihan
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SwiftBlock Elements 0.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/swiftblock-elements\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-06-12T09:53:29+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: swiftblock-elements\n"
+
+#. Plugin Name of the plugin
+#: swiftblock-elements.php
+msgid "SwiftBlock Elements"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: swiftblock-elements.php
+msgid "https://wordpress.org/plugins/swiftblock-elements/"
+msgstr ""
+
+#. Description of the plugin
+#: swiftblock-elements.php
+msgid "Professional Gutenberg blocks for testimonials, pricing, and FAQ sections with responsive controls."
+msgstr ""
+
+#. Author of the plugin
+#: swiftblock-elements.php
+msgid "johirrihan"
+msgstr ""
+
+#. Author URI of the plugin
+#: swiftblock-elements.php
+msgid "https://profiles.wordpress.org/johirrihan/"
+msgstr ""
+
+#: src/testimonials-section/render.php:184
+msgid "Testimonial slides"
+msgstr ""
+
+#. translators: %d: slide number
+#: src/testimonials-section/render.php:193
+#, php-format
+msgid "Go to testimonial %d"
+msgstr ""
+
+#: src/testimonials-section/render.php:202
+msgid "Pause slider"
+msgstr ""
+
+#: src/testimonials-slider/render.php:115
+#: src/testimonials-bento/edit.js:572
+#: src/testimonials-slider/edit.js:514
+msgid "Testimonials"
+msgstr ""
+
+#: src/testimonials-slider/render.php:131
+#: src/testimonials-slider/edit.js:123
+msgid "Previous testimonial"
+msgstr ""
+
+#: src/testimonials-slider/render.php:134
+#: src/testimonials-slider/edit.js:124
+msgid "Next testimonial"
+msgstr ""
+
+#: src/faq-section/edit.js:131
+#: src/faq-studio/edit.js:201
+msgid "Question…"
+msgstr ""
+
+#: src/faq-section/edit.js:139
+#: src/faq-studio/edit.js:209
+msgid "Toggle answer"
+msgstr ""
+
+#: src/faq-section/edit.js:150
+#: src/faq-studio/edit.js:220
+msgid "Answer…"
+msgstr ""
+
+#: src/faq-section/edit.js:165
+#: src/faq-studio/edit.js:235
+msgid "Remove item"
+msgstr ""
+
+#: src/faq-section/edit.js:219
+#: src/faq-studio/edit.js:288
+msgid "New question"
+msgstr ""
+
+#: src/faq-section/edit.js:245
+#: src/faq-studio/edit.js:314
+#: src/pricing-section/edit.js:299
+#: src/testimonials-bento/edit.js:356
+#: src/testimonials-section/edit.js:337
+#: src/testimonials-slider/edit.js:349
+msgid "Layout"
+msgstr ""
+
+#: src/faq-section/edit.js:249
+#: src/faq-studio/edit.js:318
+#: src/testimonials-bento/edit.js:360
+#: src/testimonials-section/edit.js:341
+msgid "Section Width"
+msgstr ""
+
+#: src/faq-section/edit.js:253
+#: src/faq-studio/edit.js:322
+msgid "Full Width Background"
+msgstr ""
+
+#: src/faq-section/edit.js:260
+#: src/faq-studio/edit.js:329
+#: src/testimonials-bento/edit.js:364
+msgid "Contained"
+msgstr ""
+
+#: src/faq-section/edit.js:267
+msgid "Full width stretches the background edge-to-edge while content stays inside the container."
+msgstr ""
+
+#: src/faq-section/edit.js:273
+#: src/faq-studio/edit.js:338
+#: src/pricing-section/edit.js:303
+#: src/testimonials-bento/edit.js:380
+#: src/testimonials-section/edit.js:368
+#: src/testimonials-slider/edit.js:353
+msgid "Container Max Width"
+msgstr ""
+
+#: src/faq-section/edit.js:287
+#: src/faq-studio/edit.js:352
+#: src/pricing-section/edit.js:317
+#: src/testimonials-bento/edit.js:394
+#: src/testimonials-slider/edit.js:367
+msgid "Custom Width (px)"
+msgstr ""
+
+#: src/faq-section/edit.js:304
+#: src/faq-studio/edit.js:369
+msgid "Default Open Item"
+msgstr ""
+
+#: src/faq-section/edit.js:317
+#: src/faq-studio/edit.js:382
+msgid "Allow multiple open items"
+msgstr ""
+
+#: src/faq-section/edit.js:329
+#: src/faq-studio/edit.js:431
+#: src/pricing-section/edit.js:336
+#: src/testimonials-bento/edit.js:418
+#: src/testimonials-section/edit.js:410
+#: src/testimonials-slider/edit.js:386
+msgid "Section Colors"
+msgstr ""
+
+#: src/faq-section/edit.js:333
+#: src/faq-studio/edit.js:435
+#: src/pricing-section/edit.js:340
+#: src/testimonials-bento/edit.js:422
+#: src/testimonials-slider/edit.js:390
+msgid "Section Background"
+msgstr ""
+
+#: src/faq-section/edit.js:344
+msgid "Gradient Accent"
+msgstr ""
+
+#: src/faq-section/edit.js:352
+msgid "Label Color"
+msgstr ""
+
+#: src/faq-section/edit.js:358
+#: src/faq-studio/edit.js:465
+#: src/pricing-section/edit.js:370
+#: src/testimonials-bento/edit.js:463
+#: src/testimonials-section/edit.js:444
+msgid "Heading Color"
+msgstr ""
+
+#: src/faq-section/edit.js:366
+#: src/faq-studio/edit.js:473
+msgid "Body Text"
+msgstr ""
+
+#: src/faq-section/edit.js:372
+msgid "FAQ Card Background"
+msgstr ""
+
+#: src/faq-section/edit.js:385
+#: src/faq-studio/edit.js:487
+#: src/pricing-section/edit.js:455
+#: src/testimonial-block/edit.js:143
+#: src/testimonials-bento/edit.js:520
+#: src/testimonials-section/edit.js:518
+#: src/testimonials-slider/edit.js:459
+msgid "Typography"
+msgstr ""
+
+#: src/faq-section/edit.js:401
+#: src/faq-studio/edit.js:503
+#: src/pricing-section/edit.js:471
+#: src/testimonial-block/edit.js:158
+#: src/testimonials-bento/edit.js:533
+#: src/testimonials-section/edit.js:533
+#: src/testimonials-slider/edit.js:475
+msgid "Responsive Spacing"
+msgstr ""
+
+#: src/faq-section/edit.js:408
+#: src/faq-studio/edit.js:510
+#: src/pricing-section/edit.js:478
+#: src/testimonial-block/edit.js:165
+#: src/testimonials-bento/edit.js:540
+#: src/testimonials-section/edit.js:540
+#: src/testimonials-slider/edit.js:482
+msgid "Responsive Typography"
+msgstr ""
+
+#: src/faq-section/edit.js:419
+#: src/faq-studio/edit.js:521
+msgid "FAQ Items"
+msgstr ""
+
+#: src/faq-section/edit.js:423
+#: src/faq-studio/edit.js:525
+msgid "Add FAQ item"
+msgstr ""
+
+#: src/faq-section/edit.js:439
+msgid "FAQs"
+msgstr ""
+
+#: src/faq-section/edit.js:453
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: src/faq-section/edit.js:466
+#: src/testimonials-slider/edit.js:542
+msgid "Section description…"
+msgstr ""
+
+#: src/faq-section/responsive-fields.js:16
+#: src/faq-studio/responsive-fields.js:16
+#: src/pricing-section/responsive-fields.js:16
+#: src/testimonials-bento/responsive-fields.js:16
+#: src/testimonials-section/responsive-fields.js:16
+#: src/testimonials-slider/responsive-fields.js:16
+msgid "Section Padding (Vertical)"
+msgstr ""
+
+#: src/faq-section/responsive-fields.js:24
+#: src/faq-studio/responsive-fields.js:24
+#: src/pricing-section/responsive-fields.js:24
+#: src/testimonials-bento/responsive-fields.js:24
+#: src/testimonials-slider/responsive-fields.js:24
+msgid "Section Padding (Horizontal)"
+msgstr ""
+
+#: src/faq-section/responsive-fields.js:32
+#: src/faq-studio/responsive-fields.js:32
+#: src/testimonials-slider/responsive-fields.js:32
+msgid "Column Gap"
+msgstr ""
+
+#: src/faq-section/responsive-fields.js:40
+#: src/faq-studio/responsive-fields.js:40
+msgid "FAQ Item Gap"
+msgstr ""
+
+#: src/faq-section/responsive-fields.js:51
+#: src/testimonials-bento/responsive-fields.js:88
+msgid "Label Font Size"
+msgstr ""
+
+#: src/faq-section/responsive-fields.js:58
+#: src/pricing-section/responsive-fields.js:51
+#: src/testimonials-bento/responsive-fields.js:67
+#: src/testimonials-section/responsive-fields.js:52
+#: src/testimonials-slider/responsive-fields.js:43
+msgid "Heading Font Size"
+msgstr ""
+
+#: src/faq-section/responsive-fields.js:65
+#: src/faq-studio/responsive-fields.js:58
+#: src/testimonials-bento/responsive-fields.js:81
+#: src/testimonials-slider/responsive-fields.js:50
+msgid "Description Font Size"
+msgstr ""
+
+#: src/faq-section/responsive-fields.js:72
+#: src/faq-studio/responsive-fields.js:65
+msgid "Question Font Size"
+msgstr ""
+
+#: src/faq-section/responsive-fields.js:79
+#: src/faq-studio/responsive-fields.js:72
+msgid "Answer Font Size"
+msgstr ""
+
+#: src/faq-studio/edit.js:394
+msgid "Header Links"
+msgstr ""
+
+#: src/faq-studio/edit.js:398
+msgid "Left Link Label"
+msgstr ""
+
+#: src/faq-studio/edit.js:405
+msgid "Left Link URL"
+msgstr ""
+
+#: src/faq-studio/edit.js:412
+msgid "Right Link Label"
+msgstr ""
+
+#: src/faq-studio/edit.js:422
+msgid "Right Link URL"
+msgstr ""
+
+#: src/faq-studio/edit.js:446
+msgid "FAQ Item Background"
+msgstr ""
+
+#: src/faq-studio/edit.js:457
+msgid "Accent (Gold)"
+msgstr ""
+
+#: src/faq-studio/edit.js:479
+msgid "Link Color"
+msgstr ""
+
+#: src/faq-studio/edit.js:540
+msgid "General Questions"
+msgstr ""
+
+#: src/faq-studio/edit.js:555
+msgid "Contact Us"
+msgstr ""
+
+#: src/faq-studio/edit.js:600
+#: src/testimonial-block/edit.js:203
+msgid "Select image"
+msgstr ""
+
+#: src/faq-studio/edit.js:619
+#: src/testimonial-block/edit.js:215
+msgid "Remove image"
+msgstr ""
+
+#: src/faq-studio/edit.js:633
+msgid "Intro description…"
+msgstr ""
+
+#: src/faq-studio/responsive-fields.js:51
+msgid "Navigation Font Size"
+msgstr ""
+
+#: src/pricing-section/edit.js:154
+msgid "Plan name"
+msgstr ""
+
+#: src/pricing-section/edit.js:162
+msgid "Short description…"
+msgstr ""
+
+#: src/pricing-section/edit.js:170
+msgid "Price"
+msgstr ""
+
+#: src/pricing-section/edit.js:197
+#: src/pricing-section/edit.js:272
+msgid "Get started"
+msgstr ""
+
+#: src/pricing-section/edit.js:206
+#: src/pricing-section/edit.js:274
+msgid "What included:"
+msgstr ""
+
+#: src/pricing-section/edit.js:221
+msgid "Feature"
+msgstr ""
+
+#: src/pricing-section/edit.js:267
+msgid "New plan"
+msgstr ""
+
+#: src/pricing-section/edit.js:278
+msgid "Feature item"
+msgstr ""
+
+#: src/pricing-section/edit.js:351
+#: src/testimonials-section/edit.js:471
+msgid "Badge Background"
+msgstr ""
+
+#: src/pricing-section/edit.js:362
+#: src/testimonials-section/edit.js:482
+msgid "Badge Text"
+msgstr ""
+
+#: src/pricing-section/edit.js:378
+msgid "Accent (Underline & Checks)"
+msgstr ""
+
+#: src/pricing-section/edit.js:389
+#: src/testimonials-bento/edit.js:444
+#: src/testimonials-section/edit.js:436
+#: src/testimonials-slider/edit.js:401
+msgid "Card Background"
+msgstr ""
+
+#: src/pricing-section/edit.js:397
+#: src/testimonial-block/edit.js:128
+#: src/testimonials-bento/edit.js:482
+#: src/testimonials-section/edit.js:452
+msgid "Text Color"
+msgstr ""
+
+#: src/pricing-section/edit.js:403
+msgid "Muted Text"
+msgstr ""
+
+#: src/pricing-section/edit.js:409
+msgid "Dark Button Background"
+msgstr ""
+
+#: src/pricing-section/edit.js:420
+msgid "Dark Button Text"
+msgstr ""
+
+#: src/pricing-section/edit.js:431
+msgid "Accent Button Background"
+msgstr ""
+
+#: src/pricing-section/edit.js:442
+msgid "Accent Button Text"
+msgstr ""
+
+#: src/pricing-section/edit.js:489
+msgid "Plans"
+msgstr ""
+
+#: src/pricing-section/edit.js:499
+msgid "Plan"
+msgstr ""
+
+#: src/pricing-section/edit.js:503
+msgid "Featured plan"
+msgstr ""
+
+#: src/pricing-section/edit.js:511
+#: src/testimonials-bento/edit.js:555
+msgid "Button URL"
+msgstr ""
+
+#: src/pricing-section/edit.js:521
+msgid "Price prefix"
+msgstr ""
+
+#: src/pricing-section/edit.js:531
+msgid "Price suffix"
+msgstr ""
+
+#: src/pricing-section/edit.js:541
+msgid "Features (one per line)"
+msgstr ""
+
+#: src/pricing-section/edit.js:562
+msgid "Remove plan"
+msgstr ""
+
+#: src/pricing-section/edit.js:571
+msgid "Add plan"
+msgstr ""
+
+#: src/pricing-section/edit.js:587
+msgid "Pricing"
+msgstr ""
+
+#: src/pricing-section/edit.js:602
+msgid "Plans that works best for your business"
+msgstr ""
+
+#: src/pricing-section/responsive-fields.js:32
+#: src/testimonial-block/responsive-fields.js:16
+#: src/testimonials-bento/responsive-fields.js:40
+#: src/testimonials-section/responsive-fields.js:32
+msgid "Card Padding"
+msgstr ""
+
+#: src/pricing-section/responsive-fields.js:40
+#: src/testimonials-section/responsive-fields.js:40
+msgid "Card Gap"
+msgstr ""
+
+#: src/pricing-section/responsive-fields.js:58
+msgid "Plan Description Size"
+msgstr ""
+
+#: src/pricing-section/responsive-fields.js:65
+msgid "Plan Name Size"
+msgstr ""
+
+#: src/pricing-section/responsive-fields.js:72
+msgid "Price Size"
+msgstr ""
+
+#: src/pricing-section/responsive-fields.js:79
+msgid "Feature Text Size"
+msgstr ""
+
+#: src/shared/color-field.js:45
+msgid "Custom color code"
+msgstr ""
+
+#: src/shared/color-field.js:60
+msgid "Transparent"
+msgstr ""
+
+#: src/shared/container-width.js:30
+msgid "900px — Compact"
+msgstr ""
+
+#: src/shared/container-width.js:34
+msgid "1140px — Standard"
+msgstr ""
+
+#: src/shared/container-width.js:38
+msgid "1280px — Wide"
+msgstr ""
+
+#: src/shared/container-width.js:42
+msgid "1560px — Extra Wide"
+msgstr ""
+
+#: src/shared/container-width.js:45
+msgid "Custom"
+msgstr ""
+
+#: src/shared/font-family-control.js:14
+msgid "System UI"
+msgstr ""
+
+#: src/shared/font-family-control.js:18
+msgid "Arial"
+msgstr ""
+
+#: src/shared/font-family-control.js:21
+msgid "Georgia"
+msgstr ""
+
+#: src/shared/font-family-control.js:23
+msgid "Times New Roman"
+msgstr ""
+
+#: src/shared/font-family-control.js:27
+msgid "Verdana"
+msgstr ""
+
+#: src/shared/font-family-control.js:31
+msgid "Trebuchet MS"
+msgstr ""
+
+#: src/shared/font-family-control.js:201
+msgid "Font Family"
+msgstr ""
+
+#: src/shared/font-family-control.js:204
+msgid "Loading Google Fonts…"
+msgstr ""
+
+#: src/shared/font-family-control.js:205
+msgid "Search system or Google fonts."
+msgstr ""
+
+#: src/shared/responsive-controls.js:18
+msgid "Desktop"
+msgstr ""
+
+#: src/shared/responsive-controls.js:22
+msgid "Tablet"
+msgstr ""
+
+#: src/shared/responsive-controls.js:26
+msgid "Phone"
+msgstr ""
+
+#: src/shared/responsive-controls.js:59
+msgid "Responsive Preview"
+msgstr ""
+
+#: src/shared/responsive-controls.js:63
+msgid "Choose a device to edit and preview sizes in the canvas. Phone and tablet values of 0 inherit from the larger breakpoint."
+msgstr ""
+
+#: src/shared/responsive-controls.js:111
+msgid "Editing:"
+msgstr ""
+
+#: src/testimonial-block/edit.js:107
+msgid "Colors"
+msgstr ""
+
+#: src/testimonial-block/edit.js:111
+msgid "Background Color"
+msgstr ""
+
+#: src/testimonial-block/edit.js:235
+msgid "Write the testimonial…"
+msgstr ""
+
+#: src/testimonial-block/edit.js:250
+#: src/testimonials-bento/edit.js:250
+#: src/testimonials-section/edit.js:249
+#: src/testimonials-slider/edit.js:260
+msgid "Name"
+msgstr ""
+
+#: src/testimonial-block/edit.js:263
+#: src/testimonials-bento/edit.js:260
+#: src/testimonials-section/edit.js:259
+#: src/testimonials-slider/edit.js:270
+msgid "Designation"
+msgstr ""
+
+#: src/testimonial-block/responsive-fields.js:24
+msgid "Content Gap"
+msgstr ""
+
+#: src/testimonial-block/responsive-fields.js:25
+msgid "Space between image and text."
+msgstr ""
+
+#: src/testimonial-block/responsive-fields.js:36
+#: src/testimonials-section/responsive-fields.js:59
+#: src/testimonials-slider/responsive-fields.js:57
+msgid "Quote Font Size"
+msgstr ""
+
+#: src/testimonial-block/responsive-fields.js:43
+#: src/testimonials-section/responsive-fields.js:66
+#: src/testimonials-slider/responsive-fields.js:64
+msgid "Name Font Size"
+msgstr ""
+
+#: src/testimonial-block/responsive-fields.js:50
+#: src/testimonials-section/responsive-fields.js:73
+#: src/testimonials-slider/responsive-fields.js:71
+msgid "Designation Font Size"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:172
+msgid "Metric label…"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:193
+#: src/testimonials-section/edit.js:204
+#: src/testimonials-slider/edit.js:204
+msgid "Testimonial text…"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:223
+#: src/testimonials-section/edit.js:233
+#: src/testimonials-slider/edit.js:235
+msgid "Photo"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:238
+#: src/testimonials-slider/edit.js:247
+msgid "Remove photo"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:285
+msgid "Logo"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:297
+msgid "Remove logo"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:305
+msgid "Dark card style"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:368
+#: src/testimonials-section/edit.js:356
+msgid "Full Width"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:433
+#: src/testimonials-section/edit.js:425
+msgid "Container Background"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:452
+msgid "Dark Card Background"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:471
+msgid "Muted Text Color"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:488
+msgid "Accent (Quotes & Brackets)"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:499
+msgid "Button Background"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:510
+msgid "Button Text"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:551
+msgid "Footer Bar"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:586
+msgid "Main heading…"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:599
+msgid "Sub heading…"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:612
+msgid "Description…"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:660
+msgid "Clients text…"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:690
+msgid "Reviews text…"
+msgstr ""
+
+#: src/testimonials-bento/edit.js:705
+msgid "View all reviews"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:32
+#: src/testimonials-section/responsive-fields.js:24
+msgid "Container Padding"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:48
+msgid "Grid Gap"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:56
+msgid "Header Bottom Margin"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:74
+msgid "Subheading Font Size"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:89
+msgid "Top bracket label."
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:96
+msgid "Metric Value Size"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:97
+msgid "Large numbers like 8X."
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:104
+msgid "Metric Label Size"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:111
+msgid "Large Card Quote Size"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:118
+msgid "Large Card Name Size"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:125
+msgid "Large Card Role Size"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:132
+msgid "Small Card Quote Size"
+msgstr ""
+
+#: src/testimonials-bento/responsive-fields.js:139
+msgid "Button Font Size"
+msgstr ""
+
+#: src/testimonials-section/edit.js:275
+msgid "Remove"
+msgstr ""
+
+#: src/testimonials-section/edit.js:342
+msgid "Full width stretches the background edge to edge."
+msgstr ""
+
+#: src/testimonials-section/edit.js:349
+msgid "Contained (theme width)"
+msgstr ""
+
+#: src/testimonials-section/edit.js:372
+msgid "Controls the white header box width. Slider stays full section width."
+msgstr ""
+
+#: src/testimonials-section/edit.js:386
+msgid "Custom Container Width (px)"
+msgstr ""
+
+#: src/testimonials-section/edit.js:414
+msgid "Outer Background"
+msgstr ""
+
+#: src/testimonials-section/edit.js:460
+msgid "Accent (Quote & Star)"
+msgstr ""
+
+#: src/testimonials-section/edit.js:492
+msgid "Slider"
+msgstr ""
+
+#: src/testimonials-section/edit.js:496
+msgid "Auto-scroll Speed (seconds)"
+msgstr ""
+
+#: src/testimonials-section/edit.js:500
+msgid "Higher = slower scroll. Preview on frontend after publish."
+msgstr ""
+
+#: src/testimonials-section/edit.js:573
+msgid "Badge text…"
+msgstr ""
+
+#: src/testimonials-section/edit.js:588
+msgid "Section heading…"
+msgstr ""
+
+#: src/testimonials-section/edit.js:598
+msgid "Add Testimonial"
+msgstr ""
+
+#: src/testimonials-section/responsive-fields.js:41
+msgid "Space between slider cards."
+msgstr ""
+
+#: src/testimonials-slider/edit.js:286
+msgid "Remove slide"
+msgstr ""
+
+#: src/testimonials-slider/edit.js:409
+msgid "Heading"
+msgstr ""
+
+#: src/testimonials-slider/edit.js:417
+msgid "Description"
+msgstr ""
+
+#: src/testimonials-slider/edit.js:425
+msgid "Quote Text"
+msgstr ""
+
+#: src/testimonials-slider/edit.js:433
+msgid "Quote Mark"
+msgstr ""
+
+#: src/testimonials-slider/edit.js:441
+msgid "Button Border"
+msgstr ""
+
+#: src/testimonials-slider/edit.js:449
+msgid "Button Icon"
+msgstr ""
+
+#: src/testimonials-slider/edit.js:493
+msgid "Slides"
+msgstr ""
+
+#: src/testimonials-slider/edit.js:497
+msgid "Use arrows in the block to preview slides. Edit the active slide directly on canvas."
+msgstr ""
+
+#: src/testimonials-slider/edit.js:503
+msgid "Add slide"
+msgstr ""
+
+#: src/testimonials-slider/edit.js:526
+msgid "From our community."
+msgstr ""
+
+#: src/faq-section/block.json
+msgctxt "block title"
+msgid "FAQ Section"
+msgstr ""
+
+#: src/faq-section/block.json
+msgctxt "block description"
+msgid "Two-column FAQ accordion with glass cards and expandable answers."
+msgstr ""
+
+#: src/faq-studio/block.json
+msgctxt "block title"
+msgid "FAQ Studio"
+msgstr ""
+
+#: src/faq-studio/block.json
+msgctxt "block description"
+msgid "Minimal FAQ with image sidebar, top navigation links, and plus/minus accordion."
+msgstr ""
+
+#: src/pricing-section/block.json
+msgctxt "block title"
+msgid "Pricing Section"
+msgstr ""
+
+#: src/pricing-section/block.json
+msgctxt "block description"
+msgid "Three-column pricing table with badge, heading, and feature lists."
+msgstr ""
+
+#: src/testimonial-block/block.json
+msgctxt "block title"
+msgid "Testimonial Block"
+msgstr ""
+
+#: src/testimonial-block/block.json
+msgctxt "block description"
+msgid "Display a customer testimonial with image, customizable colors, and responsive layout."
+msgstr ""
+
+#: src/testimonials-bento/block.json
+msgctxt "block title"
+msgid "Testimonials Bento"
+msgstr ""
+
+#: src/testimonials-bento/block.json
+msgctxt "block description"
+msgid "Bento grid testimonials section with metrics, ratings, and customizable colors."
+msgstr ""
+
+#: src/testimonials-section/block.json
+msgctxt "block title"
+msgid "Testimonials Section"
+msgstr ""
+
+#: src/testimonials-section/block.json
+msgctxt "block description"
+msgid "Pre-designed testimonials section template with editable content, colors, and typography."
+msgstr ""
+
+#: src/testimonials-slider/block.json
+msgctxt "block title"
+msgid "Testimonials Slider"
+msgstr ""
+
+#: src/testimonials-slider/block.json
+msgctxt "block description"
+msgid "Two-column testimonial slider with heading, navigation arrows, and editable slides."
+msgstr ""

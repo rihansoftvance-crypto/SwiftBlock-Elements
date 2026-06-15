@@ -1,0 +1,272 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "swiftblock/pricing-section",
+  "version": "0.1.0",
+  "title": "Pricing Section",
+  "category": "widgets",
+  "icon": "money-alt",
+  "description": "Three-column pricing table with badge, heading, and feature lists.",
+  "example": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string",
+      "default": "Pricing"
+    },
+    "heading": {
+      "type": "string",
+      "default": "Plans that works best for your <span class=\"swiftblock-pricing-section__underline\">business</span>"
+    },
+    "plans": {
+      "type": "array",
+      "default": [
+        {
+          "name": "Starter",
+          "description": "Lorem ipsum dolor sit amet consectetur. Cursus mauris tortor facilisis ultrices.",
+          "price": "12",
+          "pricePrefix": "$",
+          "priceSuffix": "/mo",
+          "buttonText": "Get started",
+          "buttonUrl": "#",
+          "featuresHeader": "What included:",
+          "features": [
+            "Basic features",
+            "Basic integrations",
+            "10GB data storage",
+            "Limited analytics",
+            "2 Workspaces",
+            "Chat support"
+          ],
+          "isFeatured": false
+        },
+        {
+          "name": "Business",
+          "description": "Lorem ipsum dolor sit amet consectetur. Cursus mauris tortor facilisis ultrices.",
+          "price": "48",
+          "pricePrefix": "$",
+          "priceSuffix": "/mo",
+          "buttonText": "Get started",
+          "buttonUrl": "#",
+          "featuresHeader": "Everything in Starter, plus:",
+          "features": [
+            "Business features",
+            "Business integrations",
+            "15GB data storage",
+            "Enhanced analytics",
+            "5 workspaces",
+            "Priority support"
+          ],
+          "isFeatured": true
+        },
+        {
+          "name": "Enterprise",
+          "description": "Lorem ipsum dolor sit amet consectetur. Cursus mauris tortor facilisis ultrices.",
+          "price": "96",
+          "pricePrefix": "$",
+          "priceSuffix": "/mo",
+          "buttonText": "Get started",
+          "buttonUrl": "#",
+          "featuresHeader": "Everything in Business, plus:",
+          "features": [
+            "Advanced features",
+            "Enterprise integrations",
+            "50GB data storage",
+            "Unlimited analytics",
+            "Unlimited workspaces",
+            "Dedicated account manager"
+          ],
+          "isFeatured": false
+        }
+      ]
+    },
+    "sectionBgColor": {
+      "type": "string",
+      "default": "#f3f4f6"
+    },
+    "badgeBgColor": {
+      "type": "string",
+      "default": "#a3ff33"
+    },
+    "badgeTextColor": {
+      "type": "string",
+      "default": "#0b1c10"
+    },
+    "headingColor": {
+      "type": "string",
+      "default": "#0b1c10"
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#a3ff33"
+    },
+    "cardBgColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#374151"
+    },
+    "mutedColor": {
+      "type": "string",
+      "default": "#6b7280"
+    },
+    "buttonDarkBgColor": {
+      "type": "string",
+      "default": "#0b1c10"
+    },
+    "buttonDarkTextColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "buttonAccentBgColor": {
+      "type": "string",
+      "default": "#a3ff33"
+    },
+    "buttonAccentTextColor": {
+      "type": "string",
+      "default": "#0b1c10"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "system-ui, sans-serif"
+    },
+    "headingFontSize": {
+      "type": "number",
+      "default": 48
+    },
+    "headingFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "headingFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "descriptionFontSize": {
+      "type": "number",
+      "default": 15
+    },
+    "descriptionFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "descriptionFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "planNameFontSize": {
+      "type": "number",
+      "default": 22
+    },
+    "planNameFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "planNameFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "priceFontSize": {
+      "type": "number",
+      "default": 56
+    },
+    "priceFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "priceFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "featureFontSize": {
+      "type": "number",
+      "default": 15
+    },
+    "featureFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "featureFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingY": {
+      "type": "number",
+      "default": 64
+    },
+    "sectionPaddingYTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingYMobile": {
+      "type": "number",
+      "default": 40
+    },
+    "sectionPaddingX": {
+      "type": "number",
+      "default": 24
+    },
+    "sectionPaddingXTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingXMobile": {
+      "type": "number",
+      "default": 16
+    },
+    "cardPadding": {
+      "type": "number",
+      "default": 32
+    },
+    "cardPaddingTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "cardPaddingMobile": {
+      "type": "number",
+      "default": 24
+    },
+    "cardGap": {
+      "type": "number",
+      "default": 24
+    },
+    "cardGapTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "cardGapMobile": {
+      "type": "number",
+      "default": 20
+    },
+    "containerWidth": {
+      "type": "string",
+      "default": "1280"
+    },
+    "customContainerWidth": {
+      "type": "number",
+      "default": 1280
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ],
+      "padding": false,
+      "blockGap": false
+    }
+  },
+  "textdomain": "swiftblock-elements",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

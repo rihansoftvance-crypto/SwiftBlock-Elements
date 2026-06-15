@@ -1,0 +1,212 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "swiftblock/testimonials-slider",
+  "version": "0.1.0",
+  "title": "Testimonials Slider",
+  "category": "widgets",
+  "icon": "slides",
+  "description": "Two-column testimonial slider with heading, navigation arrows, and editable slides.",
+  "example": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "From our <strong>community.</strong>"
+    },
+    "description": {
+      "type": "string",
+      "default": "Here's what other subscribers had to say about Production Online."
+    },
+    "testimonials": {
+      "type": "array",
+      "default": [
+        {
+          "content": "Production Online has helped me become a better musician and producer than I ever thought possible.",
+          "authorName": "Kyle Weznick",
+          "designation": "Media Director, Turn Around Music Group",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": ""
+        },
+        {
+          "content": "The courses are practical, well structured, and immediately useful in real production workflows.",
+          "authorName": "Sarah Mitchell",
+          "designation": "Audio Engineer, Studio North",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": ""
+        },
+        {
+          "content": "I finally understand mixing and mastering in a way that actually sticks. Highly recommended.",
+          "authorName": "James Porter",
+          "designation": "Independent Producer",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": ""
+        }
+      ]
+    },
+    "sectionBgColor": {
+      "type": "string",
+      "default": "#f7f5f2"
+    },
+    "cardBgColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "headingColor": {
+      "type": "string",
+      "default": "#111827"
+    },
+    "descriptionColor": {
+      "type": "string",
+      "default": "#6b7280"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#374151"
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#2b7fff"
+    },
+    "buttonBorderColor": {
+      "type": "string",
+      "default": "#cbd5e1"
+    },
+    "buttonTextColor": {
+      "type": "string",
+      "default": "#111827"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "system-ui, sans-serif"
+    },
+    "headingFontSize": {
+      "type": "number",
+      "default": 48
+    },
+    "headingFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "headingFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "descriptionFontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "descriptionFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "descriptionFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "contentFontSize": {
+      "type": "number",
+      "default": 22
+    },
+    "contentFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "contentFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "nameFontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "nameFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "nameFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "designationFontSize": {
+      "type": "number",
+      "default": 14
+    },
+    "designationFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "designationFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingY": {
+      "type": "number",
+      "default": 48
+    },
+    "sectionPaddingYTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingYMobile": {
+      "type": "number",
+      "default": 32
+    },
+    "sectionPaddingX": {
+      "type": "number",
+      "default": 24
+    },
+    "sectionPaddingXTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingXMobile": {
+      "type": "number",
+      "default": 16
+    },
+    "columnGap": {
+      "type": "number",
+      "default": 48
+    },
+    "columnGapTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "columnGapMobile": {
+      "type": "number",
+      "default": 32
+    },
+    "containerWidth": {
+      "type": "string",
+      "default": "1280"
+    },
+    "customContainerWidth": {
+      "type": "number",
+      "default": 1280
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ],
+      "padding": false,
+      "blockGap": false
+    }
+  },
+  "textdomain": "swiftblock-elements",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

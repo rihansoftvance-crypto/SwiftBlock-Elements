@@ -1,0 +1,228 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "swiftblock/testimonials-section",
+  "version": "0.1.0",
+  "title": "Testimonials Section",
+  "category": "widgets",
+  "icon": "format-quote",
+  "description": "Pre-designed testimonials section template with editable content, colors, and typography.",
+  "example": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string",
+      "default": "Rated 4/5 by over 1 Lakh users"
+    },
+    "heading": {
+      "type": "string",
+      "default": "Words of praise from others about our presence."
+    },
+    "testimonials": {
+      "type": "array",
+      "default": [
+        {
+          "content": "Our team's productivity soared after we started using this platform. The intuitive interface and powerful features have made our workflow seamless.",
+          "authorName": "Isabella Rodriguez",
+          "designation": "CEO and Co-founder of ABC Company",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": ""
+        },
+        {
+          "content": "The support team is exceptional, always ready to assist. This platform has been a game-changer for our business operations and growth.",
+          "authorName": "Marcus Chen",
+          "designation": "Marketing Manager at XYZ Company",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": ""
+        },
+        {
+          "content": "We've seen a significant increase in our sales since implementing this solution. The analytics and insights have helped us make better decisions.",
+          "authorName": "Sarah Johnson",
+          "designation": "Head of Sales at QW Company",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": ""
+        },
+        {
+          "content": "The customization options are fantastic. We've tailored the platform to fit our unique needs perfectly, and our team loves using it every day.",
+          "authorName": "Elena Rodriguez",
+          "designation": "Founder of Dummy Company",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": ""
+        }
+      ]
+    },
+    "sectionBgColor": {
+      "type": "string",
+      "default": "#f7f5f2"
+    },
+    "containerBgColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "cardBgColor": {
+      "type": "string",
+      "default": "#f3f4f6"
+    },
+    "headingColor": {
+      "type": "string",
+      "default": "#111827"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#374151"
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#2b7fff"
+    },
+    "badgeBgColor": {
+      "type": "string",
+      "default": "#111827"
+    },
+    "badgeTextColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "system-ui, sans-serif"
+    },
+    "headingFontSize": {
+      "type": "number",
+      "default": 40
+    },
+    "headingFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "headingFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "contentFontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "contentFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "contentFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "nameFontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "nameFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "nameFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "designationFontSize": {
+      "type": "number",
+      "default": 14
+    },
+    "designationFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "designationFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingY": {
+      "type": "number",
+      "default": 48
+    },
+    "sectionPaddingYTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingYMobile": {
+      "type": "number",
+      "default": 32
+    },
+    "containerPadding": {
+      "type": "number",
+      "default": 48
+    },
+    "containerPaddingTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "containerPaddingMobile": {
+      "type": "number",
+      "default": 32
+    },
+    "cardPadding": {
+      "type": "number",
+      "default": 24
+    },
+    "cardPaddingTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "cardPaddingMobile": {
+      "type": "number",
+      "default": 20
+    },
+    "cardGap": {
+      "type": "number",
+      "default": 20
+    },
+    "cardGapTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "cardGapMobile": {
+      "type": "number",
+      "default": 16
+    },
+    "sliderDuration": {
+      "type": "number",
+      "default": 60
+    },
+    "sectionLayout": {
+      "type": "string",
+      "default": "contained"
+    },
+    "containerWidth": {
+      "type": "string",
+      "default": "1280"
+    },
+    "customContainerWidth": {
+      "type": "number",
+      "default": 1280
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ],
+      "padding": false,
+      "blockGap": false
+    }
+  },
+  "textdomain": "swiftblock-elements",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

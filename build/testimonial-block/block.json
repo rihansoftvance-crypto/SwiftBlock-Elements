@@ -1,0 +1,130 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "swiftblock/testimonial",
+  "version": "0.1.0",
+  "title": "Testimonial Block",
+  "category": "widgets",
+  "icon": "format-quote",
+  "description": "Display a customer testimonial with image, customizable colors, and responsive layout.",
+  "example": {},
+  "attributes": {
+    "content": {
+      "type": "string",
+      "default": ""
+    },
+    "authorName": {
+      "type": "string",
+      "default": ""
+    },
+    "designation": {
+      "type": "string",
+      "default": ""
+    },
+    "imageId": {
+      "type": "number",
+      "default": 0
+    },
+    "imageUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "imageAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#f3f4f6"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#374151"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "system-ui, sans-serif"
+    },
+    "cardPadding": {
+      "type": "number",
+      "default": 24
+    },
+    "cardPaddingTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "cardPaddingMobile": {
+      "type": "number",
+      "default": 20
+    },
+    "innerGap": {
+      "type": "number",
+      "default": 20
+    },
+    "innerGapTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "innerGapMobile": {
+      "type": "number",
+      "default": 16
+    },
+    "contentFontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "contentFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "contentFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "nameFontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "nameFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "nameFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "designationFontSize": {
+      "type": "number",
+      "default": 14
+    },
+    "designationFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "designationFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ],
+      "padding": false,
+      "blockGap": false
+    }
+  },
+  "textdomain": "swiftblock-elements",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

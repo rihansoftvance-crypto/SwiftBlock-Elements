@@ -1,0 +1,15 @@
+{
+  "name": "swiftblock-elements",
+  "version": "0.2.0",
+  "description": "Professional Gutenberg blocks for testimonials, pricing, and FAQ sections.",
+  "author": "rihansoftvance",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build --blocks-manifest",
+    "start": "wp-scripts start --blocks-manifest",
+    "packages-update": "wp-scripts packages-update"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  }
+}

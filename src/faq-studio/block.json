@@ -1,0 +1,244 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "swiftblock/faq-studio",
+  "version": "0.1.0",
+  "title": "FAQ Studio",
+  "category": "widgets",
+  "icon": "editor-help",
+  "description": "Minimal FAQ with image sidebar, top navigation links, and plus/minus accordion.",
+  "example": {},
+  "attributes": {
+    "align": {
+      "type": "string",
+      "default": "full"
+    },
+    "headerLeftLabel": {
+      "type": "string",
+      "default": "General Questions"
+    },
+    "headerLeftUrl": {
+      "type": "string",
+      "default": "#"
+    },
+    "headerRightLabel": {
+      "type": "string",
+      "default": "Contact Us"
+    },
+    "headerRightUrl": {
+      "type": "string",
+      "default": "#"
+    },
+    "description": {
+      "type": "string",
+      "default": "Have questions? Find helpful answers to understand Orix and how our process makes design simple."
+    },
+    "imageId": {
+      "type": "number",
+      "default": 0
+    },
+    "imageUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "imageAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "items": {
+      "type": "array",
+      "default": [
+        {
+          "question": "What specific creative and digital services does Orix Studio actually provide?",
+          "answer": "Orix Studio provides branding, design, web development, and creative solutions customized for businesses needing continuous, professional support across projects."
+        },
+        {
+          "question": "How quickly can we start a project after subscribing?",
+          "answer": "Most teams can kick off their first project within a few business days after onboarding and asset handoff."
+        },
+        {
+          "question": "Can we pause or cancel our monthly subscription without penalties?",
+          "answer": "Yes. You can pause or cancel according to your plan terms without hidden penalties."
+        },
+        {
+          "question": "Does the subscription include unlimited revisions on all deliverables?",
+          "answer": "Revisions are included within each active request so you can refine work until it meets your standards."
+        },
+        {
+          "question": "How is Orix Studio different from traditional agencies and freelancers?",
+          "answer": "You get agency-level quality with a flexible subscription model, faster turnaround, and one dedicated creative team."
+        },
+        {
+          "question": "What types of businesses or teams typically use Orix Studio?",
+          "answer": "Growing brands, marketing teams, and founders who need ongoing design and development support use Orix Studio."
+        }
+      ]
+    },
+    "defaultOpenIndex": {
+      "type": "number",
+      "default": 0
+    },
+    "allowMultipleOpen": {
+      "type": "boolean",
+      "default": false
+    },
+    "sectionBgColor": {
+      "type": "string",
+      "default": "#f8f6f2"
+    },
+    "itemBgColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#b8956a"
+    },
+    "headingColor": {
+      "type": "string",
+      "default": "#121212"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#5a5a5a"
+    },
+    "linkColor": {
+      "type": "string",
+      "default": "#121212"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "system-ui, sans-serif"
+    },
+    "navFontSize": {
+      "type": "number",
+      "default": 15
+    },
+    "navFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "navFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "descriptionFontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "descriptionFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "descriptionFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "questionFontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "questionFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "questionFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "answerFontSize": {
+      "type": "number",
+      "default": 15
+    },
+    "answerFontSizeTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "answerFontSizeMobile": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingY": {
+      "type": "number",
+      "default": 64
+    },
+    "sectionPaddingYTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingYMobile": {
+      "type": "number",
+      "default": 40
+    },
+    "sectionPaddingX": {
+      "type": "number",
+      "default": 24
+    },
+    "sectionPaddingXTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "sectionPaddingXMobile": {
+      "type": "number",
+      "default": 16
+    },
+    "itemGap": {
+      "type": "number",
+      "default": 10
+    },
+    "itemGapTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "itemGapMobile": {
+      "type": "number",
+      "default": 8
+    },
+    "columnGap": {
+      "type": "number",
+      "default": 56
+    },
+    "columnGapTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "columnGapMobile": {
+      "type": "number",
+      "default": 32
+    },
+    "sectionLayout": {
+      "type": "string",
+      "default": "full"
+    },
+    "containerWidth": {
+      "type": "string",
+      "default": "1280"
+    },
+    "customContainerWidth": {
+      "type": "number",
+      "default": 1280
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ],
+      "padding": false,
+      "blockGap": false
+    }
+  },
+  "textdomain": "swiftblock-elements",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}
